@@ -46,27 +46,28 @@
         "guestbook": "Guestbook"
     },
 
-        "progetti": {
+    "progetti": {
         "title": "Things I've built.",
+        "imageAlt": "Screenshot of {{name}}",
         "items": {
             "mirivo": {
-                "kicker": "Personal · Portfolio",
+                "kicker": "Full stack application",
                 "description": "Multi-tenant helpdesk system with tickets, escalation, internal chat, and FAQ generation from closed tickets via Google Gemini. Demo login card for immediate access, no registration required."
             },
             "az900": {
-                "kicker": "Personal · Cloud and CI/CD",
+                "kicker": "Static site with a CI/CD pipeline",
                 "description": "Study site for the Azure Fundamentals exam: 105 flashcards, 121 questions, and a timed exam simulation. Built with Astro and React, deployed to my own VPS through a GitHub Actions pipeline that checks types, content, and links, then measures the live site with Lighthouse (94/100/100/100)."
             },
             "carrermode": {
-                "kicker": "Personal · Portfolio",
+                "kicker": "Full stack application",
                 "description": "Web app to manage job applications. AI analysis of job offer vs CV, cover letter generation, 10 visual themes, bilingual IT/EN."
             },
             "sedh": {
-                "kicker": "Client · Artist portfolio",
+                "kicker": "Website for a client",
                 "description": "Showcase portfolio for a local artist. Vanilla HTML, CSS, and JavaScript, responsive, careful attention to design and user experience."
             },
             "ricettai": {
-                "kicker": "Personal · Side project AI",
+                "kicker": "AI experiment",
                 "description": "React web app that generates recipes with Google Gemini 2.5 Flash Lite."
             }
         }

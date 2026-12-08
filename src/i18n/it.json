@@ -46,27 +46,28 @@
         "guestbook": "Guestbook"
     },
 
-        "progetti": {
+    "progetti": {
         "title": "Cose che ho costruito.",
+        "imageAlt": "Screenshot di {{name}}",
         "items": {
             "mirivo": {
-                "kicker": "Personale · Portfolio",
+                "kicker": "Applicazione full stack",
                 "description": "Sistema di helpdesk multi-tenant con ticket, escalation, chat interna e generazione FAQ da ticket chiusi via Google Gemini. Card login demo per accesso immediato senza registrazione."
             },
             "az900": {
-                "kicker": "Personale · Cloud e CI/CD",
+                "kicker": "Sito statico con pipeline CI/CD",
                 "description": "Sito per preparare l'esame Azure Fundamentals: 105 flashcard, 121 domande e simulazione d'esame con timer. Astro e React, pubblicato sul mio VPS con una pipeline GitHub Actions che controlla tipi, contenuti e link, poi misura il sito online con Lighthouse (94/100/100/100)."
             },
             "carrermode": {
-                "kicker": "Personale · Portfolio",
+                "kicker": "Applicazione full stack",
                 "description": "Web app per gestire le candidature di lavoro. Analisi AI dell'offerta vs CV, generazione cover letter, 10 temi visivi, bilingue IT/EN."
             },
             "sedh": {
-                "kicker": "Cliente · Portfolio artista",
+                "kicker": "Sito per un cliente",
                 "description": "Portfolio vetrina per un artista locale. HTML, CSS e JavaScript vanilla, responsive, attenzione al design e alla user experience."
             },
             "ricettai": {
-                "kicker": "Personale · Side project AI",
+                "kicker": "Esperimento con l'IA",
                 "description": "Web app React che genera ricette con Google Gemini 2.5 Flash Lite."
             }
         }

@@ -21,17 +21,11 @@ function Progetti(){
                 {projects.map(project => (
                     <a key={project.id} href={project.url} className="project" target="_blank" rel="noopener noreferrer">
                         <div className="project-content">
-                            <div className="project-kicker">{t(`progetti.items.${project.id}.kicker`)}</div>
-                            <div className="project-head">
-                                <h3>{project.name} <span className="arrow">↗</span></h3>
-                            </div>
-                            <p>{t(`progetti.items.${project.id}.description`)}</p>
+                            <p className="project-kicker">{t(`progetti.items.${project.id}.kicker`)}</p>
+                            <h3>{project.name}</h3>
+                            <p className="project-description">{t(`progetti.items.${project.id}.description`)}</p>
                             <div className="project-meta">
-                                <div className="project-tags">
-                                    {project.tags.map(tag => (
-                                        <span key={tag} className="tag">{tag}</span>
-                                    ))}
-                                </div>
+                                <p className="project-tags">{project.tags.join(', ')}</p>
                                 <LikeButton
                                     liked={likedByMe.has(project.id)}
                                     count={counts[project.id] || 0}
@@ -39,11 +33,11 @@ function Progetti(){
                                 />
                             </div>
                         </div>
-                        
+
                         <div className="project-image">
                             <img
                                 src={project.image}
-                                alt={`Screenshot di ${project.name}`}
+                                alt={t('progetti.imageAlt', { name: project.name })}
                                 loading="lazy"
                             />
                         </div>

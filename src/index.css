@@ -1,19 +1,22 @@
 :root {
-  /* Palette */
-  --bg: #141412;
-  --surface: #1c1c19;
-  --border: #2a2a26;
-  --border-strong: #3a3a35;
-  --text: #eeece5;
-  --text-2: #a3a09a;
-  --text-3: #5d5b54;
-  --brass: #c9a876;
-  --live: #7fb069;
+  /* Palette: tema scuro, lampada spenta */
+  --bg: #211f18;
+  --surface: #2a281f;
+  --border: #38352a;
+  --border-strong: #4a4637;
+  --text: #ece7d2;
+  --text-2: #aba58b;
+  --text-3: #98937a;
+  --brass: #d9a83f;
+  --olive: #a3ae72;
+  --live: #a3ae72;
 
   /* Tipografia */
-  --font-display: 'Fraunces', Georgia, serif;
-  --font-body: 'Inter', system-ui, sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --font-display: 'Young Serif', Georgia, serif;
+  --font-body: 'Hanken Grotesk Variable', system-ui, sans-serif;
+  /* Temporaneo: il monospace se ne va, i componenti che lo usano
+     passano al testo normale finché non li sistemiamo uno per uno */
+  --font-mono: var(--font-body);
 
   /* Layout */
   --content-max: 1200px;
@@ -23,16 +26,18 @@
   --padding-mobile: 32px;
 }
 
+/* Tema chiaro, lampada accesa */
 :root[data-theme="light"] {
-  --bg: #f2f0eb;
-  --surface: #ebe8e0;
-  --border: #d8d3c8;
-  --border-strong: #c2bcae;
-  --text: #1c1c19;
-  --text-2: #5d5b54;
-  --text-3: #8a877e;
-  --brass: #a68449;
-  --live: #5c8b4d;
+  --bg: #e4e3d5;
+  --surface: #eceade;
+  --border: #cfcdba;
+  --border-strong: #b9b7a1;
+  --text: #24231a;
+  --text-2: #55533f;
+  --text-3: #66634c;
+  --brass: #7a5a0e;
+  --olive: #4d5a2c;
+  --live: #4d5a2c;
 }
 
 /* Reset */
@@ -50,23 +55,11 @@ body {
   background: var(--bg);
   color: var(--text);
   font-family: var(--font-body);
-  font-size: 15px;
-  line-height: 1.6;
+  font-size: 17px;
+  line-height: 1.65;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  font-feature-settings: 'ss01', 'cv11';
   min-height: 100vh;
-  transition: background-color 0.3s ease, color 0.3s ease;
-}
-
-/* Transizioni tema */
-*, *::before, *::after {
-  transition:
-    background-color 0.3s ease,
-    color 0.3s ease,
-    border-color 0.3s ease,
-    fill 0.3s ease,
-    stroke 0.3s ease;
 }
 
 ::selection {
@@ -102,21 +95,4 @@ button {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
   }
-}
-
-/* Grana texture globale */
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  z-index: 1;
-  opacity: 0.06;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-  mix-blend-mode: screen;
-}
-
-:root[data-theme='light'] body::before {
-  opacity: 0.08;
-  mix-blend-mode: multiply;
 }
