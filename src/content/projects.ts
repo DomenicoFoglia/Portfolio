@@ -9,7 +9,7 @@ export type Project = {
 export const projects: Project[] = [
     {
         id: 'mirivo',
-        name:'Mirivo', 
+        name: 'Mirivo',
         url: 'https://mirivo.domenicofoglia.dev',
         image: '/projects/Mirivo.webp',
         tags: ['Laravel 13', 'React 19', 'Sanctum SPA', 'MySQL', 'Gemini AI']
@@ -17,15 +17,23 @@ export const projects: Project[] = [
 
     {
         id: 'carrermode',
-        name:'CarrerMode',
+        name: 'CarrerMode',
         url: 'https://www.carrermode.it',
         image: '/projects/CarrerMode.webp',
-        tags: ['Laravel 13', 'React 19', 'Zustand', 'MySQL', 'Recharts', 'i18nexT', 'Gemini AI']
+        tags: ['Laravel 13', 'React 19', 'Zustand', 'MySQL', 'Recharts', 'i18next', 'Gemini AI']
+    },
+
+    {
+        id: 'az900',
+        name: 'AZ-900 Studio',
+        url: 'https://az900.domenicofoglia.dev',
+        image: '/projects/AZ900.webp',
+        tags: ['Astro', 'React', 'TypeScript', 'GitHub Actions', 'Nginx']
     },
 
     {
         id: 'sedh',
-        name:'Sedh',
+        name: 'Sedh',
         url: 'https://sedh.netlify.app',
         image: '/projects/Sedh.webp',
         tags: ['HTML', 'CSS', 'Vanilla JS', 'Netlify']
@@ -33,17 +41,9 @@ export const projects: Project[] = [
 
     {
         id: 'ricettai',
-        name:'RicettAI',
+        name: 'RicettAI',
         url: 'https://ricettai.netlify.app',
         image: '/projects/RicettAI.webp',
         tags: ['React', 'Vite', 'Gemini AI']
-    },
-
-    {
-        id: 'giftchaos',
-        name:'GiftChaos - Secret Santa',
-        url: 'https://github.com/DomenicoFoglia/Secret-Santa-PHP-Laravel',
-        image: '/projects/GiftChaos.webp',
-        tags: ['Laravel', 'MySQL', 'Blade']
     },
 ]

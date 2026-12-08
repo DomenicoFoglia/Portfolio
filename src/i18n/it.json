@@ -46,12 +46,16 @@
         "guestbook": "Guestbook"
     },
 
-    "progetti": {
+        "progetti": {
         "title": "Cose che ho costruito.",
         "items": {
             "mirivo": {
                 "kicker": "Personale · Portfolio",
                 "description": "Sistema di helpdesk multi-tenant con ticket, escalation, chat interna e generazione FAQ da ticket chiusi via Google Gemini. Card login demo per accesso immediato senza registrazione."
+            },
+            "az900": {
+                "kicker": "Personale · Cloud e CI/CD",
+                "description": "Sito per preparare l'esame Azure Fundamentals: 105 flashcard, 121 domande e simulazione d'esame con timer. Astro e React, pubblicato sul mio VPS con una pipeline GitHub Actions che controlla tipi, contenuti e link, poi misura il sito online con Lighthouse (94/100/100/100)."
             },
             "carrermode": {
                 "kicker": "Personale · Portfolio",
@@ -64,10 +68,6 @@
             "ricettai": {
                 "kicker": "Personale · Side project AI",
                 "description": "Web app React che genera ricette con Google Gemini 2.5 Flash Lite."
-            },
-            "giftchaos": {
-                "kicker": "Personale · Repo pubblica",
-                "description": "Applicazione full stack per la gestione di eventi Secret Santa. Algoritmo di sorteggio senza duplicati con gestione dei vincoli tra partecipanti, autenticazione, CRUD completo e notifiche email."
             }
         }
     },
