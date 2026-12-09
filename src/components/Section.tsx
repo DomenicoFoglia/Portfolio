@@ -2,25 +2,20 @@ import type { ReactNode } from 'react'
 import './Section.css'
 
 type SectionProps = {
-    id: string;
-    numeral: string;
-    label: string;
-    title?:string;
-    children: ReactNode;
+    id: string
+    label: string
+    title?: string
+    children: ReactNode
 }
 
-function Section({id, numeral, label, title, children}: SectionProps){
+function Section({ id, label, title, children }: SectionProps) {
     return (
-        <section id={id}>
-            <span className='eyebrow'>
-                {numeral} · {label}
-            </span>
+        <section id={id} aria-labelledby={`${id}-heading`}>
+            <h2 id={`${id}-heading`} className="section-label">
+                {label}
+            </h2>
 
-            {title && (
-                <h2 className='section-title'>
-                    {title}
-                </h2>
-            )}
+            {title && <p className="section-title">{title}</p>}
 
             <div className="section-content">
                 {children}

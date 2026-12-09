@@ -7,25 +7,32 @@ section:first-of-type {
     padding-top: 0;
 }
 
-.eyebrow {
-    display: inline-block;
-    font-family: var(--font-mono);
-    font-size: 11px;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--brass);
+.section-label {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-family: var(--font-body);
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--text);
     margin-bottom: 24px;
+}
+
+.section-label::before {
+    content: '';
+    width: 48px;
+    height: 1px;
+    background: var(--brass);
 }
 
 .section-title {
     font-family: var(--font-display);
     font-size: 32px;
-    font-weight: 400;
-    font-variation-settings: 'SOFT' 50, 'WONK' 0, 'opsz' 96;
+    line-height: 1.2;
     letter-spacing: -0.015em;
-    margin-bottom: 32px;
     color: var(--text);
     max-width: 640px;
+    margin-bottom: 32px;
 }
 
 section p {

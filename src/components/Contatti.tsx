@@ -8,7 +8,6 @@ function Contatti(){
     return (
         <Section
             id='contatti'
-            numeral='V'
             label={t('nav.contatti')}
             title={t('contatti.title')}
         >

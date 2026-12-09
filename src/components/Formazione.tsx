@@ -18,7 +18,6 @@ function Formazione(){
     return (
         <Section
             id='formazione'
-            numeral= 'II'
             label= {t('nav.formazione')}
             title= {t('formazione.title')}
         >

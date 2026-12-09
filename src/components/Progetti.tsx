@@ -11,12 +11,7 @@ function Progetti(){
     const { counts, likedByMe, toggle } = useLikes();
 
     return (
-        <Section
-            id="progetti"
-            numeral="III"
-            label={t('nav.progetti')}
-            title={t('progetti.title')}
-        >
+        <Section id="progetti" label={t('nav.progetti')}>
             <div className="projects">
                 {projects.map(project => (
                     <a key={project.id} href={project.url} className="project" target="_blank" rel="noopener noreferrer">

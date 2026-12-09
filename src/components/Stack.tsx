@@ -35,7 +35,6 @@ function Stack(){
     return (
         <Section
             id='stack'
-            numeral='IV'
             label={t('nav.stack')}
             title={t('stack.title')}
         >

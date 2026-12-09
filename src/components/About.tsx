@@ -6,11 +6,7 @@ function About() {
     const { t } = useTranslation();
 
     return (
-        <Section
-            id="about"
-            numeral="I"
-            label="About"
-        >
+        <Section id="about" label={t('nav.about')}>
             <p className="p-note">
                 <Trans i18nKey="about.p1" components={{ 1: <strong /> }} />
                 <span className="marginalia">{t('about.note1')}</span>

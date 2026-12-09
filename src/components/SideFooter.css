@@ -17,11 +17,12 @@
     display: inline-flex;
     align-items: center;
     cursor: pointer;
+    border-radius: 4px;
 }
 
-.theme-toggle:hover {
-    background: rgba(255, 255, 255, 0.03);
-    border-radius: 4px;
+.theme-toggle:focus-visible {
+    outline: 2px solid var(--brass);
+    outline-offset: 2px;
 }
 
 .socials {
@@ -42,8 +43,8 @@
 .lang {
     display: flex;
     gap: 4px;
-    font-family: var(--font-mono);
-    font-size: 11px;
+    font-size: 13px;
+    font-weight: 500;
     color: var(--text-3);
 }
 

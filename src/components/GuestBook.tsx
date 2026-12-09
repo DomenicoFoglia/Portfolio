@@ -42,12 +42,7 @@ function Guestbook() {
     // }
 
     return (
-        <Section
-            id="guestbook"
-            numeral="VI"
-            label="Guestbook"
-            title={t('guestbook.title')}
-        >
+        <Section id="guestbook" label={t('nav.guestbook')}>
             <p className="guestbook-intro">{t('guestbook.intro')}</p>
 
             <form className="guestbook-form" onSubmit={handleSubmit}>

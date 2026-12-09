@@ -5,7 +5,7 @@ import Lamp from './Lamp'
 import './Lamp.css'
 
 function SideFooter() {
-    const { i18n } = useTranslation();
+    const { t, i18n } = useTranslation();
     const { theme, toggleTheme } = useTheme();
 
     const changeLang = (lang: 'it' | 'en') => {
@@ -48,24 +48,28 @@ function SideFooter() {
                     className='theme-toggle'
                     type='button'
                     onClick={toggleTheme}
-                    aria-label='Toggle theme'    
+                    aria-label={theme === 'light' ? t('sidebar.toDark') : t('sidebar.toLight')}    
                 >
                     <Lamp on={theme === 'light'} />
                 </button>
 
-                <div className="lang">
-                    <button 
-                        className={i18n.language.startsWith('it') ? 'active' : ''} 
+                <div className="lang" role="group" aria-label={t('sidebar.language')}>
+                    <button
+                        className={i18n.language.startsWith('it') ? 'active' : ''}
                         type="button"
-                        aria-label="Cambia lingua a italiano"
+                        lang="it"
+                        aria-label="Italiano"
+                        aria-pressed={i18n.language.startsWith('it')}
                         onClick={() => changeLang('it')}>
                             IT
                     </button>
-                    <span className="lang-sep">/</span>
-                    <button 
+                    <span className="lang-sep" aria-hidden="true">/</span>
+                    <button
                         className={i18n.language.startsWith('en') ? 'active' : ''}
                         type="button"
-                        aria-label="Change language to English"
+                        lang="en"
+                        aria-label="English"
+                        aria-pressed={i18n.language.startsWith('en')}
                         onClick={() => changeLang('en')}>
                             EN
                     </button>

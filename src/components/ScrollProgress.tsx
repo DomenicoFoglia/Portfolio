@@ -3,44 +3,35 @@ import { useScrollSpy } from '../hooks/useScrollSpy'
 import { useTranslation } from 'react-i18next'
 import './ScrollProgress.css'
 
-type NavItem = {
-    id: string
-    numeral: string
-}
-
-const items: NavItem[] = [
-    { id: 'about', numeral: 'I' },
-    { id: 'formazione', numeral: 'II' },
-    { id: 'progetti', numeral: 'III' },
-    { id: 'stack', numeral: 'IV' },
-    { id: 'contatti', numeral: 'V' },
-    { id: 'guestbook', numeral: 'VI' },
-]
+const items = ['about', 'formazione', 'progetti', 'stack', 'contatti', 'guestbook']
 
 function ScrollProgress() {
     const progress = useScrollProgress()
     const { t } = useTranslation()
-    const activeId = useScrollSpy(items.map(item => item.id))
+    const activeId = useScrollSpy(items)
 
     return (
-        <div className="scroll-progress" aria-hidden="true">
-            <div 
-                className="scroll-progress-bar" 
+        <div className="scroll-progress">
+            <div
+                className="scroll-progress-bar"
                 style={{ width: `${progress}%` }}
+                aria-hidden="true"
             />
 
-            <nav className="scroll-progress-nav">
-                {items.map(item => (
-                    <a
-                        key={item.id}
-                        href={`#${item.id}`}
-                        className={activeId === item.id ? 'active' : ''}
-                    >
-                            
-                        <span className="scroll-progress-num">{item.numeral}</span>
-                        <span className="scroll-progress-label">{t(`nav.${item.id}`)}</span>
-                    </a>
-                ))}
+            <nav className="scroll-progress-nav" aria-label={t('nav.ariaLabel')}>
+                {items.map(id => {
+                    const isActive = activeId === id
+                    return (
+                        <a
+                            key={id}
+                            href={`#${id}`}
+                            className={isActive ? 'active' : undefined}
+                            aria-current={isActive ? 'location' : undefined}
+                        >
+                            {t(`nav.${id}`)}
+                        </a>
+                    )
+                })}
             </nav>
         </div>
     )

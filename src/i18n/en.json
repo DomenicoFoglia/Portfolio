@@ -92,7 +92,9 @@
     },
 
     "sidebar": {
-        "ariaLabel": "About me and navigation"
+        "ariaLabel": "About me and navigation",
+        "toDark": "Switch to dark theme",
+        "toLight": "Switch to light theme"
     },
 
     "guestbook": {
