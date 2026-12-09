@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Domenico Foglia · Full Stack Developer",
+        "title": "Domenico Foglia, Full Stack Developer",
         "description": "Portfolio of Domenico Foglia, Full Stack Developer with Laravel, React, and TypeScript."
     },
 
@@ -56,7 +56,7 @@
             },
             "az900": {
                 "kicker": "Static site with a CI/CD pipeline",
-                "description": "Study site for the Azure Fundamentals exam: 105 flashcards, 121 questions, and a timed exam simulation. Built with Astro and React, deployed to my own VPS through a GitHub Actions pipeline that checks types, content, and links, then measures the live site with Lighthouse (94/100/100/100)."
+                "description": "Study site for the Azure Fundamentals exam: 105 flashcards, 121 questions, and a timed exam simulation. Deployed to my own VPS through a GitHub Actions pipeline that checks the code and measures the live site with Lighthouse."
             },
             "carrermode": {
                 "kicker": "Full stack application",
@@ -100,7 +100,6 @@
     },
 
     "guestbook": {
-        "title": "Guestbook",
         "intro": "Leave a greeting, a comment, a constructive critique. Any message is welcome.",
         "loading": "Loading greetings...",
         "empty": "No greetings yet. Be the first.",

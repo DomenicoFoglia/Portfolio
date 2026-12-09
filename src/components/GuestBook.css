@@ -108,8 +108,8 @@
 }
 
 .form-success {
-    border-left-color: var(--live);
-    background: color-mix(in srgb, var(--live) 10%, transparent);
+    border-left-color: var(--olive);
+    background: color-mix(in srgb, var(--olive) 10%, transparent);
 }
 
 .honeypot {

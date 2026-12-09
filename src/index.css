@@ -10,7 +10,6 @@
   --accent: #d9a83f;
   --danger: #c0533f;
   --olive: #a3ae72;
-  --live: #a3ae72;
 
   /* Tipografia */
   --font-display: 'Young Serif', Georgia, serif;
@@ -22,6 +21,10 @@
   --gap-desktop: 80px;
   --padding-desktop: 48px;
   --padding-mobile: 32px;
+
+  color-scheme: dark;
+  /* tema scuro, lampada spenta */
+  --bg: #211f18;
 }
 
 /* Tema chiaro, lampada accesa */
@@ -35,7 +38,9 @@
   --text-3: #66634c;
   --accent: #7a5a0e;
   --olive: #4d5a2c;
-  --live: #4d5a2c;
+
+  color-scheme: light;
+  --bg: #e4e3d5;
 }
 
 /* Reset */

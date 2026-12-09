@@ -56,7 +56,7 @@
             },
             "az900": {
                 "kicker": "Sito statico con pipeline CI/CD",
-                "description": "Sito per preparare l'esame Azure Fundamentals: 105 flashcard, 121 domande e simulazione d'esame con timer. Astro e React, pubblicato sul mio VPS con una pipeline GitHub Actions che controlla tipi, contenuti e link, poi misura il sito online con Lighthouse (94/100/100/100)."
+                "description": "Sito per preparare l'esame Azure Fundamentals: 105 flashcard, 121 domande e simulazione d'esame con timer. Pubblicato sul mio VPS con una pipeline GitHub Actions che controlla il codice e misura il sito online con Lighthouse."
             },
             "carrermode": {
                 "kicker": "Applicazione full stack",
@@ -100,7 +100,6 @@
     },
 
     "guestbook": {
-        "title": "Guestbook",
         "intro": "Lascia un saluto, un commento, una critica costruttiva. Ogni messaggio è benvenuto.",
         "loading": "Caricamento saluti...",
         "empty": "Nessun saluto ancora. Sii il primo.",
