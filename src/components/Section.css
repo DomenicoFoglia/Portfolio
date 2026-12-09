@@ -22,7 +22,7 @@ section:first-of-type {
     content: '';
     width: 48px;
     height: 1px;
-    background: var(--brass);
+    background: var(--accent);
 }
 
 .section-title {

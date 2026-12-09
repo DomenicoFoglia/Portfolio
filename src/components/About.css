@@ -21,6 +21,6 @@
     }
 
     .p-note:hover .marginalia {
-        color: var(--brass);
+        color: var(--accent);
     }
 }

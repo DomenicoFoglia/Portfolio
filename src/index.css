@@ -7,16 +7,14 @@
   --text: #ece7d2;
   --text-2: #aba58b;
   --text-3: #98937a;
-  --brass: #d9a83f;
+  --accent: #d9a83f;
+  --danger: #c0533f;
   --olive: #a3ae72;
   --live: #a3ae72;
 
   /* Tipografia */
   --font-display: 'Young Serif', Georgia, serif;
   --font-body: 'Hanken Grotesk Variable', system-ui, sans-serif;
-  /* Temporaneo: il monospace se ne va, i componenti che lo usano
-     passano al testo normale finché non li sistemiamo uno per uno */
-  --font-mono: var(--font-body);
 
   /* Layout */
   --content-max: 1200px;
@@ -35,7 +33,7 @@
   --text: #24231a;
   --text-2: #55533f;
   --text-3: #66634c;
-  --brass: #7a5a0e;
+  --accent: #7a5a0e;
   --olive: #4d5a2c;
   --live: #4d5a2c;
 }
@@ -63,7 +61,7 @@ body {
 }
 
 ::selection {
-  background: var(--brass);
+  background: var(--accent);
   color: var(--bg);
 }
 
@@ -82,7 +80,7 @@ button {
 
 /* Focus visibile per accessibilità */
 :focus-visible {
-  outline: 2px solid var(--brass);
+  outline: 2px solid var(--accent);
   outline-offset: 4px;
   border-radius: 4px;
 }

@@ -8,7 +8,7 @@
 
 .scroll-progress-bar {
     height: 2px;
-    background: var(--brass);
+    background: var(--accent);
     transition: width 0.05s ease-out;
 }
 
@@ -32,7 +32,7 @@
 .scroll-progress-nav a.active {
     color: var(--text);
     text-decoration: underline;
-    text-decoration-color: var(--brass);
+    text-decoration-color: var(--accent);
     text-decoration-thickness: 2px;
     text-underline-offset: 6px;
 }
