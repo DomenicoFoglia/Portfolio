@@ -43,6 +43,8 @@ function Progetti(){
                             <img
                                 src={project.image}
                                 alt={t('progetti.imageAlt', { name: project.name })}
+                                width={640}
+                                height={400}
                                 loading="lazy"
                             />
                         </div>

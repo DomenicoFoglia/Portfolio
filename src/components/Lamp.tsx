@@ -1,5 +1,5 @@
-import lampOn from '../assets/lamp-on.png'
-import lampOff from '../assets/lamp-off.png'
+import lampOn from '../assets/lamp-on.webp'
+import lampOff from '../assets/lamp-off.webp'
 
 type Props = {
     on: boolean
@@ -8,8 +8,8 @@ type Props = {
 function Lamp({ on }: Props) {
     return (
         <span className={`lamp ${on ? 'is-on' : 'is-off'}`}>
-            <img src={lampOff} alt="" className="lamp-img lamp-img-off" aria-hidden="true" />
-            <img src={lampOn} alt="" className="lamp-img lamp-img-on" aria-hidden="true" />
+            <img src={lampOff} alt="" width={22} height={32} className="lamp-img lamp-img-off" aria-hidden="true" />
+            <img src={lampOn} alt="" width={22} height={32} className="lamp-img lamp-img-on" aria-hidden="true" />
         </span>
     )
 }
