@@ -10,12 +10,12 @@ type CategoriaStack = {
 const categories: CategoriaStack[] = [
     {
         id: 'frontend',
-        items: ['React', 'JavaScript', 'TypeScript', 'Vite', 'Zustand', 'Recharts', 'Bootstrap', 'HTML', 'CSS']
+        items: ['JavaScript', 'TypeScript', 'React',  'Vite', 'Bootstrap', 'HTML', 'CSS']
     },
 
     {
         id: 'backend',
-        items: ['PHP', 'Laravel', 'Sanctum', 'REST API', 'MySQL', 'SQL']
+        items: ['PHP', 'Laravel', 'REST API', 'MySQL', 'SQL']
     },
 
     {
@@ -41,14 +41,13 @@ function Stack(){
             <div className="stack-list">
                 {categories.map(category => (
                     <div key={category.id} className="stack-row">
-                        <div className="stack-label">{t(`stack.categories.${category.id}`)}</div>
-                        <div className="stack-items">
+                        <h3 className="stack-label">{t(`stack.categories.${category.id}`)}</h3>
+                        <ul className="stack-items">
                             {category.items.map(item => (
-                                <span key={item}>{item}</span>
+                                <li key={item}>{item}</li>
                             ))}
-                        </div>
+                        </ul>
                     </div>
-                    
                 ))}
             </div>
         </Section>

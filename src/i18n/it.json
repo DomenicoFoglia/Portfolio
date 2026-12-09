@@ -1,6 +1,6 @@
 {
     "meta": {
-        "title": "Domenico Foglia · Full Stack Developer",
+        "title": "Domenico Foglia, Full Stack Developer",
         "description": "Portfolio di Domenico Foglia, Full Stack Developer con Laravel, React e TypeScript."
     },
     
@@ -21,7 +21,7 @@
     },
 
     "formazione": {
-        "title": "Come sono arrivato qui.",
+        "title": "Come sono arrivato qui",
         "items": {
             "aulab": {
                 "title": "Corso Full Stack Developer",
@@ -47,7 +47,7 @@
     },
 
     "progetti": {
-        "title": "Cose che ho costruito.",
+        "title": "Cose che ho costruito",
         "imageAlt": "Screenshot di {{name}}",
         "items": {
             "mirivo": {
@@ -75,7 +75,7 @@
     },
 
     "stack": {
-        "title": "Strumenti che uso ogni giorno.",
+        "title": "Strumenti che uso",
         "categories": {
             "frontend": "Frontend",
             "backend": "Backend",
@@ -85,7 +85,7 @@
     },
 
     "contatti": {
-        "title": "Parliamone.",
+        "title": "Parliamone",
         "p1": "Sto cercando un ruolo da <1>Full Stack Developer</1> o <2>Backend / Frontend Developer</2>. Disponibile in presenza, ibrido o da remoto. Aperto a trasferimenti in tutta Italia.",
         "p2": "Il modo migliore per raggiungermi è via email o LinkedIn, rispondo entro 24 ore.",
         "colophonLeft": "Domenico Foglia · Catanzaro, IT · ",
@@ -95,7 +95,8 @@
     "sidebar": {
         "ariaLabel": "Chi sono e navigazione",
         "toDark": "Passa al tema scuro",
-        "toLight": "Passa al tema chiaro"
+        "toLight": "Passa al tema chiaro",
+        "language": "Lingua"
     },
 
     "guestbook": {

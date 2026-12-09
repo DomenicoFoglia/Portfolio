@@ -11,7 +11,7 @@ function Progetti(){
     const { counts, likedByMe, toggle } = useLikes();
 
     return (
-        <Section id="progetti" label={t('nav.progetti')}>
+        <Section id="progetti" label={t('nav.progetti')} title={t('progetti.title')}>
             <div className="projects">
                 {projects.map(project => (
                     <article key={project.id} className="project">
