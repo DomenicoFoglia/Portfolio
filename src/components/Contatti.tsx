@@ -18,8 +18,8 @@ function Contatti(){
                 </p>
                 <p>{t('contatti.p2')}</p>
                 <a href="mailto:foglia.dmnc@gmail.com" className="contact-cta">
-                    foglia.dmnc@gmail.com 
-                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2}>
+                    foglia.dmnc@gmail.com
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2} aria-hidden="true">
                         <path d="M5 12h14M13 6l6 6-6 6" />
                     </svg>
                 </a>

@@ -1,24 +1,22 @@
 import './LikeButton.css'
+import { useTranslation } from 'react-i18next'
 
 type Props = {
+    name: string
     liked: boolean
     count: number
     onToggle: () => void
 }
 
-function LikeButton({ liked, count, onToggle }: Props) {
-    const handleClick = (e: React.MouseEvent) => {
-        e.preventDefault()
-        e.stopPropagation()
-        onToggle()
-    }
+function LikeButton({ name, liked, count, onToggle }: Props) {
+    const { t } = useTranslation()
 
     return (
         <button
             type="button"
             className={`like-button ${liked ? 'liked' : ''}`}
-            onClick={handleClick}
-            aria-label={liked ? 'Rimuovi mi piace' : 'Metti mi piace'}
+            onClick={onToggle}
+            aria-pressed={liked}
         >
             <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">
                 <path
@@ -29,6 +27,7 @@ function LikeButton({ liked, count, onToggle }: Props) {
                     strokeLinejoin="round"
                 />
             </svg>
+            <span className="visually-hidden">{t('progetti.like', { name })}</span>
             <span className="like-count">{count}</span>
         </button>
     )

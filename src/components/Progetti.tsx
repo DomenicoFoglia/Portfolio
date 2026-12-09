@@ -14,14 +14,24 @@ function Progetti(){
         <Section id="progetti" label={t('nav.progetti')}>
             <div className="projects">
                 {projects.map(project => (
-                    <a key={project.id} href={project.url} className="project" target="_blank" rel="noopener noreferrer">
+                    <article key={project.id} className="project">
                         <div className="project-content">
                             <p className="project-kicker">{t(`progetti.items.${project.id}.kicker`)}</p>
-                            <h3>{project.name}</h3>
+                            <h3>
+                                <a
+                                    href={project.url}
+                                    className="project-link"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    {project.name}
+                                </a>
+                            </h3>
                             <p className="project-description">{t(`progetti.items.${project.id}.description`)}</p>
                             <div className="project-meta">
                                 <p className="project-tags">{project.tags.join(', ')}</p>
                                 <LikeButton
+                                    name={project.name}
                                     liked={likedByMe.has(project.id)}
                                     count={counts[project.id] || 0}
                                     onToggle={() => toggle(project.id)}
@@ -36,7 +46,7 @@ function Progetti(){
                                 loading="lazy"
                             />
                         </div>
-                    </a>
+                    </article>
                 ))}
             </div>
         </Section>

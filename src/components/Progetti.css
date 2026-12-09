@@ -5,6 +5,7 @@
 }
 
 .project {
+    position: relative;
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px;
@@ -46,6 +47,10 @@
     line-height: 1.2;
     color: var(--text);
     margin: 0 0 12px;
+}
+
+.project-link {
+    color: inherit;
     text-decoration: underline;
     text-decoration-color: transparent;
     text-decoration-thickness: 1.5px;
@@ -53,9 +58,25 @@
     transition: text-decoration-color 0.2s ease;
 }
 
-.project:hover h3,
-.project:focus-visible h3 {
+.project-link::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 6px;
+}
+
+.project:hover .project-link,
+.project-link:focus-visible {
     text-decoration-color: currentColor;
+}
+
+.project-link:focus-visible {
+    outline: none;
+}
+
+.project-link:focus-visible::after {
+    outline: 2px solid var(--brass);
+    outline-offset: 2px;
 }
 
 .project-description {
@@ -89,4 +110,10 @@
     width: 100%;
     height: auto;
     display: block;
+}
+
+/* Il cuore sta sopra il livello del link, quindi resta cliccabile da solo */
+.project .like-button {
+    position: relative;
+    z-index: 1;
 }

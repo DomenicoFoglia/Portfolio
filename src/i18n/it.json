@@ -63,14 +63,15 @@
                 "description": "Web app per gestire le candidature di lavoro. Analisi AI dell'offerta vs CV, generazione cover letter, 10 temi visivi, bilingue IT/EN."
             },
             "sedh": {
-                "kicker": "Sito per un cliente",
+                "kicker": "Sito vetrina per un cliente",
                 "description": "Portfolio vetrina per un artista locale. HTML, CSS e JavaScript vanilla, responsive, attenzione al design e alla user experience."
             },
             "ricettai": {
                 "kicker": "Esperimento con l'IA",
                 "description": "Web app React che genera ricette con Google Gemini 2.5 Flash Lite."
             }
-        }
+        },
+        "like": "Mi piace per {{name}}:"
     },
 
     "stack": {

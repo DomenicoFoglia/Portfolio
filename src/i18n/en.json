@@ -63,14 +63,15 @@
                 "description": "Web app to manage job applications. AI analysis of job offer vs CV, cover letter generation, 10 visual themes, bilingual IT/EN."
             },
             "sedh": {
-                "kicker": "Website for a client",
+                "kicker": "Showcase website for a client",
                 "description": "Showcase portfolio for a local artist. Vanilla HTML, CSS, and JavaScript, responsive, careful attention to design and user experience."
             },
             "ricettai": {
                 "kicker": "AI experiment",
                 "description": "React web app that generates recipes with Google Gemini 2.5 Flash Lite."
             }
-        }
+        },
+        "like": "Like {{name}}:"
     },
 
     "stack": {
